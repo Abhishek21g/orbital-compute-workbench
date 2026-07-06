@@ -3,7 +3,7 @@
 **Track:** Product only (no upstream PR)  
 **Branch:** `feature/orbital-compute-workbench`  
 **Brief:** `agent/TARGET_BRIEF_STARCLOUD.md`  
-**Status:** Phase 2 complete — 35 tests green
+**Status:** Phase 3 complete — published + site deployed
 
 ---
 
@@ -66,8 +66,8 @@ orbital-compute report --receipt out/receipts/*/manifest.json
 | Phase | Output | Status |
 |-------|--------|--------|
 | 1 | TARGET_BRIEF + equations | done |
-| 2 | EXECUTION_BOARD + MVP + tests | **in progress** |
-| 3 | GitHub publish + site deploy | pending |
+| 2 | EXECUTION_BOARD + MVP + tests | done |
+| 3 | GitHub publish + site deploy | **done** |
 | 4 | Outreach draft | pending |
 
 ---

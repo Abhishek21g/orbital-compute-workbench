@@ -1,7 +1,7 @@
 # Target Brief: Starcloud — Orbital Compute Workbench
 
-**Phase:** 2 complete (MVP shipped locally)  
-**Status:** Ready for Phase 3 (publish + deploy)  
+**Phase:** 3 complete (published + deployed)  
+**Status:** Ready for Phase 4 (outreach)  
 **Workspace:** `~/starcloud`  
 **Product track only:** no upstream PR (no public engineering GitHub)
 
@@ -531,7 +531,7 @@ Every `ASSUMPTION` must appear in receipt `assumptions[]` so users can override 
 |-------|--------|--------|
 | **1** | This brief + approved equations | done |
 | **2** | `EXECUTION_BOARD.md` + Python MVP + tests | **done** |
-| 3 | Site + example receipt + GitHub publish | pending |
+| 3 | Site + example receipt + GitHub publish | **done** |
 | 4 | Outreach draft (careers@ / contact form) | pending |
 
 **Approve to proceed:** Reply with changes to parameters/equations, or "approved" to start Phase 2 (`EXECUTION_BOARD.md` + implementation).

@@ -1,0 +1,10 @@
+name: nanogpt-tiny
+kind: train
+description: "nanoGPT baby-Shakespeare scale train (Karpathy milestone class)"
+n_params: 1300000
+n_tokens: 320000
+mfu: 0.25
+memory_bytes: 20800000
+checkpoint_bytes: 5200000
+output_bytes: 5200000
+raw_bytes: 0

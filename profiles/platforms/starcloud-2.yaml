@@ -1,0 +1,30 @@
+name: starcloud-2
+description: "8 kW orbital datacenter demonstrator with B200 GPUs"
+gpu_model: NVIDIA B200
+gpu_count: 2
+gpu_peak_flops: 4500000000000000.0
+gpu_peak_w: 2000
+gpu_idle_w: 200
+gpu_vram_gb: 192
+gpu_t_max_c: 90
+bus_w: 2000
+radiator_area_m2: 12.0
+radiator_epsilon: 0.85
+t_sink_k: 200
+thermal_capacitance_j_per_k: 2000
+solar_array_peak_w: 10000
+panel_efficiency: 0.30
+battery_wh: 5000
+orbital_period_s: 5436
+eclipse_fraction: 0.35
+contact_window_s: 720
+downlink_bps: 1000000000
+assumptions:
+  - gpu_count_b200
+  - gpu_derated_power_orbit
+  - radiator_area
+  - solar_array_peak
+  - battery_wh
+  - eclipse_fraction
+  - contact_window
+  - downlink_rate

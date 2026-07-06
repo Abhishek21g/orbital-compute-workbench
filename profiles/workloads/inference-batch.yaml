@@ -1,0 +1,9 @@
+name: inference-batch
+kind: infer
+description: "7B-class LLM forward-pass batch inference"
+n_params: 7000000000
+tokens_total: 65536
+mfu: 0.35
+memory_bytes: 28000000000
+output_bytes: 134217728
+raw_bytes: 0

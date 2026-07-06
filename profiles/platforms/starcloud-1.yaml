@@ -1,0 +1,29 @@
+name: starcloud-1
+description: "60 kg Corvus-Micro bus, first H100 in orbit (~325 km LEO)"
+gpu_model: NVIDIA H100
+gpu_count: 1
+gpu_peak_flops: 989000000000000.0
+gpu_peak_w: 500
+gpu_idle_w: 80
+gpu_vram_gb: 80
+gpu_t_max_c: 95
+bus_w: 150
+radiator_area_m2: 1.2
+radiator_epsilon: 0.85
+t_sink_k: 200
+thermal_capacitance_j_per_k: 500
+solar_array_peak_w: 800
+panel_efficiency: 0.30
+battery_wh: 400
+orbital_period_s: 5436
+eclipse_fraction: 0.35
+contact_window_s: 480
+downlink_bps: 150000000
+assumptions:
+  - gpu_derated_power_orbit
+  - radiator_area
+  - solar_array_peak
+  - battery_wh
+  - eclipse_fraction
+  - contact_window
+  - downlink_rate

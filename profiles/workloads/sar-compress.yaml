@@ -1,0 +1,8 @@
+name: sar-compress
+kind: sar
+description: "SAR edge pipeline — TB raw scene to GB detections before downlink"
+raw_bytes: 1200000000000
+output_bytes: 8000000000
+flops_per_byte: 50
+mfu: 0.30
+memory_bytes: 64000000000
